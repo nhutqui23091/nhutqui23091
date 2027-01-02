@@ -1,63 +1,52 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=nhutqui23091&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Vibe%20Coder%20%E2%80%A2%20Building%20with%20AI&descAlignY=60&descSize=18" alt="header" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Nhut Qui. I build games and apps with AI.">
+</picture>
+
+I'm a vibe coder. I describe what I want to AI agents like Claude Code and Cursor, test what comes back, and keep going until it ships.
+
+**[X](https://x.com/nhutqui2309)** · **[LinkedIn](https://www.linkedin.com/in/qui-nhut-68a125226/)** · **[Oneliq](https://oneliq.xyz/)**
+
+## Games
+
+<a href="https://nhutqui23091.github.io/clapstone/"><img src="assets/clapstone.svg" width="100%" alt="Clapstone. Fold the floor shut on the monsters."></a>
+
+**Clapstone** is a 3D dungeon crawler with hinged floors. Flip a slab and it shuts on whoever stands where it lands. Twelve floors, four bosses, and a new layout every run.
+
+**[Play in your browser](https://nhutqui23091.github.io/clapstone/)** (desktop, mouse and keyboard) · [Code](https://github.com/nhutqui23091/clapstone)
+
+<p>
+  <a href="https://github.com/nhutqui23091/keel"><img src="assets/keel.svg" width="49%" alt="Keel. 4th of 558 finalists."></a>
+  <a href="https://github.com/nhutqui23091/brinelight"><img src="assets/brinelight.svg" width="49%" alt="Brinelight. Every card moves the tide."></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hi+there%2C+I'm+a+Vibe+Coder+%F0%9F%91%8B;I+turn+ideas+into+apps+with+AI+%F0%9F%A4%96;Prompt+%E2%86%92+Build+%E2%86%92+Ship+%F0%9F%9A%80;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Typing SVG" />
-</p>
+**[Keel](https://github.com/nhutqui23091/keel)** is a block-building game on the back of a sea giant. Every block has weight, and too much on one side capsizes the island. It placed 4th in a make.fun game-building contest.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/qui-nhut-68a125226/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/nhutqui2309"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://komarev.com/ghpvc/?username=nhutqui23091&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+**[Brinelight](https://github.com/nhutqui23091/brinelight)** is a roguelike deckbuilder about a lighthouse keeper on a drowned coast. It runs offline, with all art and sound made in code.
 
----
+## Web app
 
-### 🧠 About me
+<a href="https://oneliq.xyz/"><img src="assets/oneliq.svg" width="100%" alt="Oneliq. One USDC balance across 8 chains."></a>
 
-- 🎧 I build things by **vibe coding** — describing ideas to AI and shipping them fast
-- 🤖 Daily drivers: **Claude Code**, **Cursor** and a lot of curiosity
-- 🌱 Currently exploring web apps, automation and Web3 tools
-- ⚡ Motto: *ideas are cheap, shipping is everything*
+**Oneliq** shows your USDC on eight chains as one balance, and lets you spend it across them with a single signature. Live on Arc mainnet.
 
-### 🛠️ Tools & Stack
+**[Open Oneliq](https://oneliq.xyz/)** · [Code](https://github.com/nhutqui23091/Oneliq)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-</p>
+## Tools and guides
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vscode,vercel&theme=dark" alt="Skills" />
-</p>
+- **[Home Assistant Telegram Alerts](https://github.com/nhutqui23091/home-assistant-telegram-alerts)**: your house sends you a photo when something moves, and you tap a button to turn on the light.
+- **[Vibe Coder Security](https://github.com/nhutqui23091/vibe-coder-security)**: a short security guide for people who build with AI, plus a scanner for agent files.
+- **[Cube Two-Phase](https://github.com/nhutqui23091/cube-two-phase)**: a Rubik's Cube solver in TypeScript and WebAssembly.
+- **[Free AI Toolbox](https://github.com/nhutqui23091/free-ai-toolbox)**: free models, APIs and coding tools, based on a list by [12britz](https://github.com/12britz/awesome-free-models).
 
-### 📊 GitHub Stats
+## Activity
 
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhutqui23091/nhutqui23091/output/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/nhutqui23091/nhutqui23091/output/activity-light.svg" width="100%" alt="Weekly contributions over the past year">
+</picture>
 
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" />
-  <img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nhutqui23091&theme=github-dark-blue&hide_border=true" alt="Streak" />
-</p>
-
-### 🐍 Snake eating my contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhutqui23091/nhutqui23091/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nhutqui23091/nhutqui23091/output/github-snake.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/nhutqui23091/nhutqui23091/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=100&section=footer" alt="footer" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhutqui23091/nhutqui23091/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/nhutqui23091/nhutqui23091/output/github-snake.svg" width="100%" alt="A snake eating my contribution graph">
+</picture>
