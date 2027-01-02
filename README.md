@@ -7,6 +7,14 @@ I'm a vibe coder. I describe what I want to AI agents like Claude Code and Curso
 
 **[X](https://x.com/nhutqui2309)** · **[LinkedIn](https://www.linkedin.com/in/qui-nhut-68a125226/)** · **[Oneliq](https://oneliq.xyz/)**
 
+## Free AI tools
+
+<a href="https://github.com/nhutqui23091/free-ai-toolbox"><img src="assets/toolbox.svg" width="100%" alt="Free AI Toolbox. 300+ free models, APIs and tools."></a>
+
+**Free AI Toolbox** is a list of ways to build with AI without paying first: free API keys, coding agents, models you can run at home, image and voice tools. It builds on a list by [12britz](https://github.com/12britz/awesome-free-models).
+
+**[Browse the toolbox](https://github.com/nhutqui23091/free-ai-toolbox)** · [Start here](https://github.com/nhutqui23091/free-ai-toolbox#start-here) · [Free APIs](https://github.com/nhutqui23091/free-ai-toolbox#-free-api-providers) · [Coding assistants](https://github.com/nhutqui23091/free-ai-toolbox#-ai-coding-assistants) · [Run locally](https://github.com/nhutqui23091/free-ai-toolbox#-local-inference-tools)
+
 ## Games
 
 <a href="https://nhutqui23091.github.io/clapstone/"><img src="assets/clapstone.svg" width="100%" alt="Clapstone. Fold the floor shut on the monsters."></a>
@@ -37,7 +45,6 @@ I'm a vibe coder. I describe what I want to AI agents like Claude Code and Curso
 - **[Home Assistant Telegram Alerts](https://github.com/nhutqui23091/home-assistant-telegram-alerts)**: your house sends you a photo when something moves, and you tap a button to turn on the light.
 - **[Vibe Coder Security](https://github.com/nhutqui23091/vibe-coder-security)**: a short security guide for people who build with AI, plus a scanner for agent files.
 - **[Cube Two-Phase](https://github.com/nhutqui23091/cube-two-phase)**: a Rubik's Cube solver in TypeScript and WebAssembly.
-- **[Free AI Toolbox](https://github.com/nhutqui23091/free-ai-toolbox)**: free models, APIs and coding tools, based on a list by [12britz](https://github.com/12britz/awesome-free-models).
 
 ## Activity
 
